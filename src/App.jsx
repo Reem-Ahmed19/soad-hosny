@@ -4,6 +4,7 @@ import Biography from "./components/Biography/Biography";
 import Filmography from "./components/Filmography/Filmography";
 import Legacy from "./components/Legacy/Legacy";
 import Gallery from "./components/Gallery/Gallery";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Filmography />
       <Legacy />
       <Gallery />
+      <Footer />
     </div>
   );
 }
