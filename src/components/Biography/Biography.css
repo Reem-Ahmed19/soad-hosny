@@ -175,8 +175,26 @@
 }
 
 @media (max-width: 560px) {
+  .bio {
+    padding: 64px 20px;
+  }
+  .bio__quote {
+    padding-left: 16px;
+    font-size: 22px;
+  }
   .bio__stats {
     flex-wrap: wrap;
     row-gap: 24px;
+    gap: 40px;
+  }
+  .bio__media {
+    height: 300px;
+  }
+  .bio__photo--main {
+    height: 260px;
+  }
+  .bio__photo--small {
+    width: 140px;
+    height: 170px;
   }
 }

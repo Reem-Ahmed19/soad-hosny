@@ -4,7 +4,6 @@ function Biography() {
   return (
     <section className="bio">
       <div className="bio__inner">
-     
         <div className="bio__content">
           <div className="bio__eyebrow">
             <span className="bio__eyebrow-line" />
@@ -48,8 +47,6 @@ function Biography() {
             </div>
           </div>
         </div>
-
-      
         <div className="bio__media">
           <div className="bio__photo bio__photo--main">
             <img

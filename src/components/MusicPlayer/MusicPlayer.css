@@ -1,0 +1,52 @@
+.music {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 500;
+  display: flex;
+  gap: 10px;
+}
+
+.music__btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 239, 226, 0.25);
+  background: rgba(28, 26, 23, 0.85);
+  backdrop-filter: blur(6px);
+  color: #f4efe2;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.music__icon {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.music__btn:hover:not(:disabled),
+.music__btn:focus-visible:not(:disabled) {
+  background: #a8302a;
+  transform: scale(1.06);
+}
+
+.music__btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+@media (max-width: 560px) {
+  .music {
+    right: 16px;
+    bottom: 16px;
+    gap: 8px;
+  }
+  .music__btn {
+    width: 40px;
+    height: 40px;
+  }
+}

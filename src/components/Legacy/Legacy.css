@@ -3,10 +3,7 @@
 .legacy {
   position: relative;
   overflow: hidden;
-  background-image: url(/src/assets/images/hero.jpg.jpg);
-    background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background: linear-gradient(160deg, #7c1f1f 0%, #5c1616 100%);
   padding: 90px 32px;
 }
 
@@ -64,7 +61,6 @@
   line-height: 1.8;
   color: rgba(246, 239, 228, 0.65);
 }
-
 
 
 @media (max-width: 720px) {

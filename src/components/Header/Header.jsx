@@ -1,9 +1,20 @@
+import { useState } from "react";
 import "./Header.css";
 
+const LINKS = [
+  { href: "#biography", label: "Biography" },
+  { href: "#filmography", label: "Filmography" },
+  { href: "#legacy", label: "Legacy" },
+  { href: "#gallery", label: "Gallery" },
+];
+
 function Header() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <header className="header">
       <div className="header__inner">
+      
         <div className="header__brand">
           <div className="header__logo">SH</div>
           <div className="header__brand-text">
@@ -12,28 +23,39 @@ function Header() {
           </div>
         </div>
 
-     
-        <nav className="header__nav">
-          <a href="#biography" className="header__link">
-            Biography
-          </a>
-          <a href="#filmography" className="header__link">
-            Filmography
-          </a>
-          <a href="#legacy" className="header__link">
-            Legacy
-          </a>
-          <a href="#gallery" className="header__link">
-            Gallery
-          </a>
+    
+        <nav className={`header__nav ${menuOpen ? "header__nav--open" : ""}`}>
+          {LINKS.map((link) => (
+            <a
+              href={link.href}
+              className="header__link"
+              key={link.href}
+              onClick={() => setMenuOpen(false)}
+            >
+              {link.label}
+            </a>
+          ))}
+          <button className="header__cta header__cta--mobile">
+            Watch Films
+          </button>
         </nav>
 
-     
+    
         <div className="header__actions">
           <span className="header__diamond" aria-hidden="true">
             ✦
           </span>
           <button className="header__cta">Watch Films</button>
+          <button
+            className={`header__burger ${menuOpen ? "header__burger--open" : ""}`}
+            onClick={() => setMenuOpen((open) => !open)}
+            aria-label="Toggle navigation menu"
+            aria-expanded={menuOpen}
+          >
+            <span />
+            <span />
+            <span />
+          </button>
         </div>
       </div>
     </header>

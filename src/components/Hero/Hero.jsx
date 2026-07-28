@@ -16,7 +16,6 @@ function Hero() {
       <span className="hero__est" aria-hidden="true">
         EST.
       </span>
-
       <div className="hero__eyebrow">
         <span className="hero__eyebrow-line" />
         <span className="hero__eyebrow-text">
@@ -57,8 +56,6 @@ function Hero() {
             </a>
           </div>
         </div>
-
-       
         <div className="hero__media">
           <div className="hero__filmstrip" aria-hidden="true" />
 

@@ -102,6 +102,7 @@
 }
 
 
+
 @media (max-width: 760px) {
   .gallery__grid {
     grid-template-columns: repeat(2, 1fr);
@@ -134,5 +135,18 @@
   .gallery__item--g {
     grid-column: 2;
     grid-row: 4;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    padding: 56px 20px 70px;
+  }
+  .gallery__grid {
+    grid-template-rows: repeat(4, 120px);
+    gap: 8px;
+  }
+  .gallery__number {
+    font-size: 34px;
   }
 }
